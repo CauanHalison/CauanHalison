@@ -15,19 +15,43 @@ Estudante de **Engenharia de Software** na Universidade Federal do Ceará, com i
 
 ## 🛠️ Tecnologias e ferramentas
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
 ## 🚀 Projetos em destaque
+
+### Scheduling APP — [Acesse a Aplicação](https://scheduling-app-cauan5.vercel.app/login) | [Acesse o Repositório](https://github.com/CauanHalison/scheduling-api)
+Sistema Inteligente de Gestão de Agendas e Reservas de Horários (Fullstack)
+Plataforma completa voltada para profissionais que realizam atendimentos (consultas, mentorias e serviços), permitindo configurar tipos de eventos, grade de disponibilidade semanal, bloqueios de agenda e vitrine pública de agendamentos com suporte nativo a múltiplos fusos horários.
+
+#### ⚙️ Backend (API)
+API RESTful construída com foco em consistência transacional sob alta concorrência, cache distribuído e processamento assíncrono.
+* **Stack**: Java 21, Spring Boot 3.4, Spring Security, Spring Data JPA, PostgreSQL 16, Redis 7, Flyway e Docker.
+* **Prevenção de Conflitos (Anti Double-Booking)**: Proteção contra reservas simultâneas no mesmo horário diretamente no PostgreSQL via constraints de exclusão espacial (`btree_gist`) e locks pessimistas (`SKIP LOCKED`) em jobs agendados.
+* **Segurança, Cache e Rate Limiting**: Autenticação stateless com JWT (rotação de Refresh Token e blacklist de logout no Redis), além de fluxo *passwordless* via **Magic Link** para convidados protegido por *rate limiting* por IP e e-mail.
+* **Notificações e Convites `.ics`**: Envio assíncrono de e-mails de confirmação, cancelamento e lembretes automáticos com anexo de calendário `.ics` gerado via **iCal4j**.
+* **Qualidade e CI/CD**: Cobertura com **155 testes automatizados** (unitários e de integração real usando **JUnit 5, Mockito e Testcontainers**) e pipeline de integração e entrega contínua com **GitHub Actions**.
+
+#### 💻 Frontend React (Web App)
+Interface moderna e responsiva tanto para o painel administrativo do prestador quanto para a jornada pública de reserva do convidado.
+* **Stack**: React 19, Vite, TypeScript, Tailwind CSS v4, TanStack React Query v5, React Hook Form e Zod.
+* **Gerenciamento de Estado Assíncrono**: Cache inteligente, paginação, filtros sincronizados com a URL e invalidação automática de disponibilidade com TanStack Query.
+* **Sessão Transparente e UX**: Renovação automática de Access Token via interceptors do Axios, calendário interativo localizado (`react-day-picker` + `date-fns`) e layout adaptável para dispositivos móveis.
+
+---
 
 ### Bibliotech
 Sistema de Gerenciamento de Biblioteca (Fullstack)
@@ -52,14 +76,11 @@ Uma interface de usuário moderna, rápida e altamente interativa para gerenciam
 ### [hypnos-data](https://github.com/CauanHalison/hypnos-data-1)
 Análise de padrões de estilo de vida que influenciam a qualidade do sono — desenvolvido no **Bootcamp de Ciências de Dados do Atlântico Avanti 2025**.
 
-### [Cardapio-otimo](https://github.com/CauanHalison/Cardapio-otimo)
-Geração de planos de refeições semanais otimizados utilizando **Programação Linear Inteira Mista (MIP)** e **Algoritmo Genético** para minimizar custos e garantir metas nutricionais.
-
 ---
 
 ## 🎯 Objetivos e trajetória
 
-Estou em formação como engenheiro de software e busco atuar em áreas com forte demanda técnica, como dados,front-end, back-end e soluções baseadas em IA. Meu objetivo é construir uma carreira sólida em empresas que valorizem inovação e boas práticas de engenharia.
+Estou em formação como engenheiro de software e busco atuar em áreas com forte demanda técnica, como dados, front-end, back-end e soluções baseadas em IA. Meu objetivo é construir uma carreira sólida em empresas que valorizem inovação e boas práticas de engenharia.
 
 ---
 
